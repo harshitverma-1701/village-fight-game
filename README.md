@@ -1,8 +1,9 @@
-# Afternoon Panchayat Clash
+<img width="1549" height="865" alt="image" src="https://github.com/user-attachments/assets/c1cbf3ac-408a-44ad-a4a7-91bc7e7b4f1d" /># Afternoon Panchayat Clash
 
 A comic 2D arcade fighter set in a summer village courtyard. 1P vs AI or local 2P, best of 3 rounds of 60 seconds.
 
-![Gameplay](docs/screenshot.png)
+<img width="1549" height="865" alt="image" src="https://github.com/user-attachments/assets/69b76b28-b405-49fd-a337-0134b4032ac2" />
+
 
 ## ▶ [Play it in your browser](https://labs.google.com/pillowfort/g/83c6e4b3-5d77-479d-8d66-3f171b8ca99d)
 
