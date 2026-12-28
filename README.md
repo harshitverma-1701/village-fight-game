@@ -1,4 +1,4 @@
-<img width="1549" height="865" alt="image" src="https://github.com/user-attachments/assets/c1cbf3ac-408a-44ad-a4a7-91bc7e7b4f1d" /># Afternoon Panchayat Clash
+# Afternoon Panchayat Clash
 
 A comic 2D arcade fighter set in a summer village courtyard. 1P vs AI or local 2P, best of 3 rounds of 60 seconds.
 
