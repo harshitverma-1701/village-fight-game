@@ -5,7 +5,7 @@ A comic 2D arcade fighter set in a summer village courtyard. 1P vs AI or local 2
 <img width="1549" height="865" alt="image" src="https://github.com/user-attachments/assets/69b76b28-b405-49fd-a337-0134b4032ac2" />
 
 
-## ▶ [Play it in your browser](https://harshitverma-1701.github.io/village-fight-game/)
+## ▶ [Play it in your browser](https://kakasays.github.io/village-fight-game/)
 
 Playing on Pillowfort needs an eligible personal Google account. At launch it is limited to users 18+ in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines, with a waitlist elsewhere.
 
